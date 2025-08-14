@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/rail-license-generator-frontend/', // Use relative paths for GitHub Pages deployment
+  base: '/RAIL-license-generator-frontend-react/', // Use relative paths for GitHub Pages deployment
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
